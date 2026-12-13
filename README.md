@@ -1,6 +1,6 @@
 <p align="center">
-<a href="https://github.com/j-joshna"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Joshna%20Mariya%20Jose&fontSize=66&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Engineer%20and%20Researcher%20%C2%B7%20Health%20AI%20and%20LLMs&descSize=24&descAlignY=64" width="100%" alt="Joshna Mariya Jose, Engineer and Researcher in Health AI and LLMs" /></a>
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+LLMs+patients+can+trust.;%3E+research%3A+LLM+safety%2C+clinical+ML%2C+imaging.;%3E+engineer+first%2C+researcher+by+choice." width="100%" alt="building LLMs patients can trust" />
+<a href="https://github.com/j-joshna"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Joshna%20Mariya%20Jose&fontSize=66&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Software%20and%20AI%20Engineer%20%C2%B7%20Health%20AI%20and%20LLMs&descSize=24&descAlignY=64" width="100%" alt="Joshna Mariya Jose, Software and AI Engineer" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+LLMs+patients+can+trust.;%3E+research%3A+LLM+safety%2C+clinical+ML%2C+imaging.;%3E+shipping+backends%2C+models+and+LLM+apps." width="100%" alt="building LLMs patients can trust" />
 </p>
 
 <p align="center">
@@ -19,12 +19,12 @@
 
 ```python
 me = {
-    "does":     "builds and studies AI for healthcare, from backend to model",
+    "does":     "builds reliable software and AI, from backend to model",
     "based":    "India",
     "was":      "Full Stack Developer @ Isogent Partners",
     "degree":   "MS Information Science, UNT · B.Tech CSE",
     "learning": "fine-tuning (LoRA), RAG, AI agents",
-    "open_to":  "PhD positions in health AI · AI/ML engineering roles",
+    "focus":    "LLM safety · clinical ML · backend systems",
     "speaks":   ["English", "Malayalam", "French"],
 }
 ```
@@ -36,11 +36,11 @@ me = {
 <tr><td><b>2021</b></td><td>Finished my B.Tech in CSE at Presidency University with a first published paper, then joined FIS as a Software Engineer</td></tr>
 <tr><td><b>2023</b></td><td>Moved to the US for my master's at UNT and started as a Graduate Teaching Assistant</td></tr>
 <tr><td><b>2024</b></td><td>Graduated cum laude with a 3.83 GPA and joined Isogent Partners as a Full Stack Developer</td></tr>
-<tr><td><b>2026</b></td><td>Back in India, building health-AI research projects and freelancing</td></tr>
+<tr><td><b>2026</b></td><td>Back in India, freelancing and building health-AI projects</td></tr>
 </table>
 </details>
 
-## 🔬 research interests
+## 🔬 what I'm exploring
 
 - **Faithful clinical text simplification.** When an LLM rewrites medical text for patients, how do we check that nothing critical gets lost?
 - **Trustworthy clinical ML.** Do models rely on the same signals clinicians do, and where do they miss patients?
@@ -131,7 +131,7 @@ me = {
 <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,java,spring,fastapi,postgres,mysql,mongodb,aws,azure,docker,githubactions,jenkins,git,linux&perline=8&theme=dark" alt="Tech stack" />
 </p>
 
-<p align="center"><b>Open to PhD positions in health AI and to AI/ML engineering roles. Let's talk.</b></p>
+<p align="center"><b>Building AI people can trust, from backend to model. Let's talk.</b></p>
 
 <p align="center">
 <a href="mailto:joshnajose@my.unt.edu"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
