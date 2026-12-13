@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/15K%2B-daily_API_requests-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="15K+ daily API requests" />
-<img src="https://img.shields.io/badge/60s_%E2%86%92_20s-dashboard_reports-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Dashboard reports cut from 60s to 20s" />
-<img src="https://img.shields.io/badge/3.8_GPA-MS_Information_Science-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3.8 GPA, MS Information Science" />
+<img src="https://img.shields.io/badge/3.83-cum_laude-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3.83 GPA, cum laude" />
+<img src="https://img.shields.io/badge/ex--Fortune_500-FIS-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Ex-Fortune 500, FIS" />
+<img src="https://img.shields.io/badge/%2B25%25-inventory_accuracy-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="+25% inventory accuracy" />
 </p>
 
 ## 🧬 about
@@ -35,7 +35,7 @@ me = {
 <table>
 <tr><td><b>2021</b></td><td>Finished my B.Tech in CSE at Presidency University with a first published paper, then joined FIS as a Software Engineer</td></tr>
 <tr><td><b>2023</b></td><td>Moved to the US for my master's at UNT and started as a Graduate Teaching Assistant</td></tr>
-<tr><td><b>2024</b></td><td>Graduated with a 3.8 GPA and joined Isogent Partners as a Full Stack Developer</td></tr>
+<tr><td><b>2024</b></td><td>Graduated cum laude with a 3.83 GPA and joined Isogent Partners as a Full Stack Developer</td></tr>
 <tr><td><b>2026</b></td><td>Back in India, building health-AI research projects and freelancing</td></tr>
 </table>
 </details>
