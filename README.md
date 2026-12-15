@@ -45,6 +45,7 @@ me = {
 - **Faithful clinical text simplification.** When an LLM rewrites medical text for patients, how do we check that nothing critical gets lost?
 - **Trustworthy clinical ML.** Do models rely on the same signals clinicians do, and where do they miss patients?
 - **Medical imaging under class imbalance.** Making rare but dangerous classes, like melanoma, harder for a model to miss.
+- **Remote monitoring for older adults.** Can comparing someone to their own normal activity cut false alerts without missing real emergencies?
 
 ## 💼 experience
 
@@ -80,14 +81,21 @@ me = {
 <a href="https://j-joshna.github.io/cleardischarge/demo/"><img src="https://img.shields.io/badge/try_the_demo-A21517?style=for-the-badge" alt="Try the demo" /></a>
 </td>
 <td width="50%" valign="top">
+<h3>⌚ <a href="https://github.com/j-joshna/carewatch">CareWatch</a></h3>
+<sub><b>wearable sensing · fall detection · alerts</b></sub>
+<p>Detects falls and unusual inactivity from wearable data and escalates alerts from the person to a caregiver to family. Compares a personal activity baseline against a population one, with every split grouped by person.</p>
+<p><img src="https://img.shields.io/badge/98.9%25-falls_detected-A21517?labelColor=0A0A0A" alt="98.9% of falls detected" /> <img src="https://img.shields.io/badge/%E2%88%9233%25-false_alerts-A21517?labelColor=0A0A0A" alt="33% fewer false alerts" /></p>
+<p><code>scikit-learn</code> <code>pandas</code> <code>SisFall</code> <code>Fitbit</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>🔬 <a href="https://github.com/j-joshna/melanoma-class-weighting">Melanoma Class Weighting</a></h3>
 <sub><b>medical imaging · controlled experiment</b></sub>
 <p>Does class weighting help a CNN catch melanoma? Two MobileNetV2 models trained identically on HAM10000, with splits grouped by lesion so no lesion leaks into the test set.</p>
 <p><img src="https://img.shields.io/badge/10%2C015-dermoscopic_images-A21517?labelColor=0A0A0A" alt="10,015 dermoscopic images" /> <img src="https://img.shields.io/badge/0.51_%E2%86%92_0.55-macro_F1-A21517?labelColor=0A0A0A" alt="Macro F1 from 0.51 to 0.55" /></p>
 <p><code>TensorFlow</code> <code>Keras</code> <code>scikit-learn</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>❤️ <a href="https://github.com/j-joshna/heart-disease-attribution">Heart Disease Attribution</a></h3>
 <sub><b>clinical ML · interpretability</b></sub>
@@ -95,6 +103,8 @@ me = {
 <p><img src="https://img.shields.io/badge/0.906-CV_ROC_AUC-A21517?labelColor=0A0A0A" alt="0.906 cross-validated ROC AUC" /> <img src="https://img.shields.io/badge/297-patients-A21517?labelColor=0A0A0A" alt="297 patients" /></p>
 <p><code>scikit-learn</code> <code>pandas</code> <code>matplotlib</code></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🎥 <a href="https://github.com/j-joshna/class-quality">Class Quality Assessor</a></h3>
 <sub><b>24-hour build · LLM evaluation</b></sub>
@@ -102,20 +112,21 @@ me = {
 <p><img src="https://img.shields.io/badge/24h-build-A21517?labelColor=0A0A0A" alt="24-hour build" /> <img src="https://img.shields.io/badge/8%2F10-within_one_tier-A21517?labelColor=0A0A0A" alt="8 of 10 within one tier" /></p>
 <p><code>Streamlit</code> <code>Whisper</code> <code>Gemini</code> <code>OpenCV</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🛡️ <a href="https://github.com/j-joshna/honest-rag">Honest RAG</a></h3>
 <sub><b>RAG · refusal guard</b></sub>
 <p>A retrieval-first RAG API that scores its evidence before answering and refuses when confidence is low, instead of hallucinating.</p>
 <p><code>FastAPI</code> <code>ChromaDB</code> <code>sentence-transformers</code> <code>Gemini</code></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>📚 Uncovering Themes in News</h3>
 <sub><b>NLP research project · UNT</b></sub>
 <p>Five-person team comparing LDA and BERTopic on 4,500+ news articles. I led the literature review and built the BERTopic pipeline: BERT embeddings, UMAP, then HDBSCAN.</p>
 <p><code>BERTopic</code> <code>LDA</code> <code>Gensim</code></p>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
