@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/3.83-cum_laude-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3.83 GPA, cum laude" />
+<img src="https://img.shields.io/badge/3.83-GPA_%C2%B7_UNT-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3.83 GPA, UNT" />
 <img src="https://img.shields.io/badge/ex--Fortune_500-FIS-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Ex-Fortune 500, FIS" />
 <img src="https://img.shields.io/badge/%2B25%25-inventory_accuracy-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="+25% inventory accuracy" />
 </p>
